@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roof Leak Repair NYC | Five Boroughs Roofing</title>
 <meta name="description" content="Roof leak and flat roof repair across Brooklyn, Queens, the Bronx, Manhattan and Staten Island. Straight answers, written estimates, and a call back fast. Call Five Boroughs Roofing.">
-<link rel="canonical" href="https://YOURUSERNAME.github.io/">
-<script type="application/ld+json">
+<link rel="canonical" href="https://fiveboroughsroofing.github.io/"><script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RoofingContractor","name":"Five Boroughs Roofing","telephone":"+1-555-555-0123","areaServed":["Brooklyn","Queens","The Bronx","Manhattan","Staten Island"],"description":"Roof leak repair, flat roof repair and brownstone roofing across New York City."}
 </script>
 <script type="application/ld+json">
