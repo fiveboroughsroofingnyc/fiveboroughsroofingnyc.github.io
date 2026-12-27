@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roof Leak Repair NYC | Five Boroughs Roofing</title>
+<meta name="description" content="Roof leak and flat roof repair across Brooklyn, Queens, the Bronx, Manhattan and Staten Island. Straight answers, written estimates, and a call back fast. Call Five Boroughs Roofing.">
+<link rel="canonical" href="https://YOURUSERNAME.github.io/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RoofingContractor","name":"Five Boroughs Roofing","telephone":"+1-555-555-0123","areaServed":["Brooklyn","Queens","The Bronx","Manhattan","Staten Island"],"description":"Roof leak repair, flat roof repair and brownstone roofing across New York City."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How long can water sit on a flat roof?","acceptedAnswer":{"@type":"Answer","text":"Water that is still on a flat roof 48 hours after the rain stops is called ponding. A little standing water right after a storm is normal, but anything longer wears down the roof membrane."}},
+{"@type":"Question","name":"Why does my roof leak keep coming back after a repair?","acceptedAnswer":{"@type":"Answer","text":"Usually the patch covered the symptom and not the source. Water travels along the roof deck, so the drip inside the ceiling is often far from the real opening. Bad flashing, clogged drains and ponding are the usual causes."}},
+{"@type":"Question","name":"Can I fix a roof leak with coating?","acceptedAnswer":{"@type":"Answer","text":"A coating does not move water to a drain, so it will not fix ponding. Coating over standing water or wet insulation can trap the problem underneath."}},
+{"@type":"Question","name":"Do I need a licensed contractor for roof work in New York City?","acceptedAnswer":{"@type":"Answer","text":"New York City requires a Home Improvement Contractor license for most residential work. Always check a contractor's license with the city before you sign anything."}}
+]}
+</script>
+<style>
+:root{--navy:#14213d;--orange:#e85d04;--cream:#faf6f0;--ink:#1f2933;--line:#e3ddd2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;line-height:1.65}
+h1,h2,h3,.btn,nav a,.callbar{font-family:'Helvetica Neue',Arial,sans-serif}
+a{color:var(--navy)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;flex-wrap:wrap;gap:10px}
+.logo{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:1.2rem;color:#fff;text-decoration:none}
+.logo span{color:var(--orange)}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:.95rem}
+.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:6px;font-size:1.05rem}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.hero{background:var(--cream);padding:56px 0 48px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:2.3rem;line-height:1.2;margin:0 0 14px;color:var(--navy)}
+.hero p.lead{font-size:1.15rem;max-width:720px}
+.hero .actions{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+section{padding:44px 0}
+section.tint{background:var(--cream)}
+h2{color:var(--navy);font-size:1.7rem;margin:0 0 14px}
+h3{color:var(--navy);margin:22px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px}
+.card h3{margin-top:0}
+.answer{background:#fff;border-left:5px solid var(--orange);padding:14px 18px;margin:16px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{font-weight:700;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif}
+footer{background:var(--navy);color:#cfd6e4;padding:34px 0 90px;font-size:.95rem}
+footer a{color:#fff}
+.callbar{position:fixed;bottom:0;left:0;right:0;background:var(--orange);text-align:center;padding:12px;z-index:50}
+.callbar a{color:#fff;font-weight:800;font-size:1.1rem;text-decoration:none}
+@media(min-width:760px){.callbar{display:none}footer{padding-bottom:34px}}
+@media(max-width:600px){.hero h1{font-size:1.8rem}nav{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a class="logo" href="/">Five Boroughs <span>Roofing</span></a>
+<nav>
+<a href="/roof-leak-repair.html">Leak Repair</a>
+<a href="/flat-roof-repair.html">Flat Roofs</a>
+<a href="/emergency-roof-leak.html">Emergency</a>
+<a href="/brooklyn.html">Brooklyn</a>
+<a href="/queens.html">Queens</a>
+</nav>
+<a class="btn" href="tel:+15555550123">Call (555) 555-0123</a>
+</div>
+</header>
+
+<main>
+
+<div class="hero">
+<div class="wrap">
+<h1>Roof Leak Repair in New York City, Done Once and Done Right</h1>
+<p class="lead">If water is coming through your ceiling, call now. We find where the water really gets in, show you in plain words, and give you a written price before any work starts.</p>
+<div class="actions">
+<a class="btn" href="tel:+15555550123">Call (555) 555-0123</a>
+<a class="btn alt" href="/emergency-roof-leak.html">Leaking Right Now?</a>
+</div>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<h2>What Is Five Boroughs Roofing?</h2>
+<div class="answer"><strong>Short answer:</strong> Five Boroughs Roofing connects New York City property owners with local roofers for leak repair, flat roof repair and replacement in Brooklyn, Queens, the Bronx, Manhattan and Staten Island.</div>
+<p>Roofs in this city are not like roofs in the suburbs. A Brooklyn brownstone has a flat roof with a tar or rubber membrane, a parapet wall, a skylight and an old brick chimney. A Queens two-family house might have a shingle roof on the front and a flat section in the back. A Bronx six-family walk-up has a roof hatch, a bulkhead and a drain that has not been cleaned in years. Each one fails in a different way, so each one needs a different fix.</p>
+<p>That is why we built this site around problems, not just services. You will find pages on ponding water, on skylight leaks, on parapet flashing, and on the question we hear the most: why does my leak keep coming back? We answer these straight, with no scare tactics.</p>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap">
+<h2>Where the Water Is Really Coming From</h2>
+<div class="answer"><strong>Short answer:</strong> On NYC roofs, most leaks start at a joint or an edge, not in the middle of the roof. The usual suspects are flashing, seams, drains and skylights.</div>
+<p>Water is sneaky. It enters at one spot, runs along the roof deck or a beam, and drips out somewhere else, sometimes ten feet away. So the stain on your ceiling tells you the neighborhood of the problem, not the address. A good roofer follows the water back to the opening. A rushed one puts tar on the nearest bump and leaves.</p>
+<div class="grid">
+<div class="card"><h3>Flashing</h3><p>The metal or membrane strip where the roof meets a wall, a chimney, a vent or a parapet. When it cracks or lifts, water slides right behind it.</p></div>
+<div class="card"><h3>Seams</h3><p>Flat roofs are made of sheets joined together. As the roof ages, seams loosen, especially after a few freeze and thaw winters.</p></div>
+<div class="card"><h3>Drains and scuppers</h3><p>Clogged drains hold water on the roof. Leaves, dirt and old patches block them faster than most owners think.</p></div>
+<div class="card"><h3>Skylights and hatches</h3><p>The frame and the seal around a skylight or roof hatch wear out long before the roof does.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Flat Roofs: The Most Common Roof in the Five Boroughs</h2>
+<div class="answer"><strong>Short answer:</strong> If water is still sitting on your flat roof 48 hours after the rain stops, that is ponding, and it will shorten the life of the roof.</div>
+<p>A flat roof is not really flat. It has a slight slope that sends water toward a drain, a scupper or a gutter. When the deck sags, the insulation gets crushed, or a drain sits too high, water collects in low spots. A little puddle right after a storm is normal. A puddle that is still there two days later is a problem. It adds weight, feeds algae, freezes in winter and turns any tiny crack into a leak.</p>
+<p>Here is something many contractors will not tell you. A coat of sealant over a ponding area does not fix it, because coating does not move water to a drain. Real fixes include clearing the drains, adding a scupper, building up a small tapered section called a cricket, or adding tapered insulation. Which one is right depends on the roof, and that is why the first step is always a proper look.</p>
+<p><a href="/flat-roof-repair.html">Read our flat roof repair guide</a> or <a href="/ponding-water-flat-roof.html">learn how ponding water works</a>.</p>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap">
+<h2>Why a Roof Leak Keeps Coming Back</h2>
+<div class="answer"><strong>Short answer:</strong> A leak comes back when the repair covered the stain and not the source. Fix the cause, whether it is flashing, drainage or an aging membrane, and the leak stays fixed.</div>
+<p>This is the number one complaint homeowners post in reviews and neighborhood forums. A handyman patches a spot, it holds for a few weeks, and then the ceiling stains again. Three things usually went wrong. The patch was in the wrong place. The old roof was too worn to hold any patch. Or the real problem was drainage, so water kept finding a new way in.</p>
+<h3>What a proper leak repair looks like</h3>
+<p>First, someone goes up and looks at the whole roof, not just the corner above the stain. Second, they check the flashing, the seams, the drains and every penetration. Third, you get a written, itemized price that says what will be done and with which materials. Fourth, you get photos of the problem before and after. If a roofer will not itemize, that is a red flag.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Roofing Help by Borough</h2>
+<p>Every borough has its own mix of buildings and its own roof troubles. Pick yours to see what is typical there.</p>
+<div class="grid">
+<div class="card"><h3><a href="/brooklyn.html">Brooklyn</a></h3><p>Brownstones and rowhouses in Park Slope, Bedford-Stuyvesant and Brooklyn Heights, with flat roofs, parapets and old flashing.</p></div>
+<div class="card"><h3><a href="/queens.html">Queens</a></h3><p>Attached brick homes in Astoria and Ridgewood, plus two-family houses in Forest Hills and Jackson Heights.</p></div>
+<div class="card"><h3><a href="/bronx.html">The Bronx</a></h3><p>Prewar walk-ups and multi-family buildings in Fordham and Riverdale, where roof hatches and drains cause trouble.</p></div>
+<div class="card"><h3><a href="/manhattan.html">Manhattan</a></h3><p>Townhouses and mid-rise buildings in Harlem and the Upper West Side, where terraces and bulkheads add leak points.</p></div>
+<div class="card"><h3><a href="/staten-island.html">Staten Island</a></h3><p>Mostly pitched shingle roofs on single-family homes, where wind, trees and storms do the damage.</p></div>
+</div>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap">
+<h2>Before You Hire Any Roofer in New York</h2>
+<div class="answer"><strong>Short answer:</strong> Ask for the license number, a written itemized estimate, proof of insurance, and the warranty in writing. Verify the license with the city yourself.</div>
+<p>New York City requires a Home Improvement Contractor license for most residential work, issued through the city's consumer protection department. Do not take anyone's word for it. Look it up. Ask whether the job needs a permit, and who pulls it. If your building is a landmark or sits in a historic district, roof work you can see from the street may need approval from the Landmarks Preservation Commission first.</p>
+<p>Also ask what happens if the leak returns. A real warranty is written down, says what it covers, and says how long it lasts. A promise made on the phone is not a warranty. We explain more on our <a href="/hiring-a-roofer-nyc.html">hiring checklist page</a>.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Common Questions</h2>
+<details open><summary>How long can water sit on a flat roof?</summary><p>About 48 hours after the rain stops is the usual limit. After that it counts as ponding and should be fixed.</p></details>
+<details><summary>Why does my roof leak only when it rains hard?</summary><p>Heavy rain overwhelms drains and pushes water sideways under loose flashing. A leak that only shows up in big storms often points to a drainage or flashing problem.</p></details>
+<details><summary>Can I patch a leak myself?</summary><p>You can put a tarp over it or place a bucket to protect your ceiling for now. Climbing on a wet roof is dangerous, so leave the real repair to a pro.</p></details>
+<details><summary>Is a free roof inspection really free?</summary><p>Many companies offer one. Ask up front whether there is a fee, and whether you get a written report with photos.</p></details>
+<details><summary>Should I repair or replace my roof?</summary><p>If the damage is limited and the roof is not near the end of its life, repair usually makes sense. If leaks keep appearing in new places, replacement may cost less over time.</p></details>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap" style="text-align:center">
+<h2>Got a Leak? Talk to Someone Now</h2>
+<p>Call and tell us where the stain is, what kind of building it is, and when it started. We will tell you straight what to do next.</p>
+<a class="btn" href="tel:+15555550123">Call (555) 555-0123</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<p><strong>Five Boroughs Roofing</strong><br>Serving Brooklyn, Queens, the Bronx, Manhattan and Staten Island.</p>
+<p><a href="/roof-leak-repair.html">Roof Leak Repair</a> | <a href="/flat-roof-repair.html">Flat Roof Repair</a> | <a href="/emergency-roof-leak.html">Emergency Help</a> | <a href="/hiring-a-roofer-nyc.html">Hiring Checklist</a></p>
+<p>Five Boroughs Roofing is a lead service that connects property owners with independent local roofing contractors. Always verify a contractor's license and insurance before work begins.</p>
+</div>
+</footer>
+
+<div class="callbar"><a href="tel:+15555550123">Tap to Call: (555) 555-0123</a></div>
+
+</body>
+</html>
